@@ -1,0 +1,500 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "lens24f",
+    "printedName": "lens24f",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CoreGraphics",
+        "printedName": "CoreGraphics",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "ImageIO",
+        "printedName": "ImageIO",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "UniformTypeIdentifiers",
+        "printedName": "UniformTypeIdentifiers",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Flutter",
+        "printedName": "Flutter",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Lens24fPlugin",
+        "printedName": "Lens24fPlugin",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "register",
+            "printedName": "register(with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterPluginRegistrar",
+                "printedName": "any Flutter.FlutterPluginRegistrar",
+                "usr": "c:objc(pl)FlutterPluginRegistrar"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@lens24f@objc(cs)Lens24fPlugin(cm)registerWithRegistrar:",
+            "mangledName": "$s7lens24f13Lens24fPluginC8register4withySo07FlutterC9Registrar_p_tFZ",
+            "moduleName": "lens24f",
+            "static": true,
+            "objc_name": "registerWithRegistrar:",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handle",
+            "printedName": "handle(_:result:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlutterMethodCall",
+                "printedName": "Flutter.FlutterMethodCall",
+                "usr": "c:objc(cs)FlutterMethodCall"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Any?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@lens24f@objc(cs)Lens24fPlugin(im)handleMethodCall:result:",
+            "mangledName": "$s7lens24f13Lens24fPluginC6handle_6resultySo17FlutterMethodCallC_yypSgctF",
+            "moduleName": "lens24f",
+            "objc_name": "handleMethodCall:result:",
+            "declAttributes": [
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Lens24fPlugin",
+                "printedName": "lens24f.Lens24fPlugin",
+                "usr": "c:@M@lens24f@objc(cs)Lens24fPlugin"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@lens24f@objc(cs)Lens24fPlugin(im)init",
+            "mangledName": "$s7lens24f13Lens24fPluginCACycfc",
+            "moduleName": "lens24f",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@lens24f@objc(cs)Lens24fPlugin",
+        "mangledName": "$s7lens24f13Lens24fPluginC",
+        "moduleName": "lens24f",
+        "declAttributes": [
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Security",
+        "printedName": "Security",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "CryptoKit",
+        "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Lens24",
+        "printedName": "Lens24",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/CardImageEncoder.swift",
+      "kind": "FloatLiteral",
+      "offset": 467,
+      "length": 4,
+      "value": "0.85"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 200,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 205,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 210,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 215,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 220,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "IntegerLiteral",
+      "offset": 862,
+      "length": 4,
+      "value": "1000"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "StringLiteral",
+      "offset": 2022,
+      "length": 31,
+      "value": "\"com.vlasentiy.lens24f.license\""
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "kind": "StringLiteral",
+      "offset": 2085,
+      "length": 16,
+      "value": "\"trial_start_ms\""
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "kind": "StringLiteral",
+      "offset": 80,
+      "length": 66,
+      "value": "\"eb62329a41ac2f6f969d07c95e442d24b3ef53d322d2de425faf8765166f1f61\""
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "kind": "IntegerLiteral",
+      "offset": 307,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "kind": "IntegerLiteral",
+      "offset": 367,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "kind": "IntegerLiteral",
+      "offset": 374,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseVerifier.swift",
+      "kind": "StringLiteral",
+      "offset": 216,
+      "length": 7,
+      "value": "\"L24.1\""
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseVerifier.swift",
+      "kind": "StringLiteral",
+      "offset": 264,
+      "length": 45,
+      "value": "\"^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$\""
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 175,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 205,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 237,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 261,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 514,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1063,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1108,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1140,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13959,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19532,
+      "length": 4,
+      "value": "1023"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19586,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19644,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
+      "kind": "FloatLiteral",
+      "offset": 19679,
+      "length": 4,
+      "value": "0.55"
+    }
+  ]
+}

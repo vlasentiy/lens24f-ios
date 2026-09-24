@@ -1,0 +1,10 @@
+framework module lens24f {
+  umbrella header "lens24f-umbrella.h"
+
+  export *
+  module * { export * }
+}
+
+module lens24f.Swift {
+  header "lens24f-Swift.h"
+}
