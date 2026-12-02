@@ -43,11 +43,21 @@ typedef NS_ERROR_ENUM(Lens24ErrorDomain, Lens24ErrorCode) {
     Lens24ErrorCodeCameraAccessDenied = 2,
     /// The capture device could not be opened.
     Lens24ErrorCodeCameraUnavailable = 3,
+    /// License key rejected during `setLicenseKey:` (malformed, bad signature, expired, bundle mismatch).
+    Lens24ErrorCodeLicenseInvalid = 4,
+    /// Scan refused (evaluation ended, license invalid, or expired).
+    Lens24ErrorCodeLicenseRequired = 5,
 };
 
 @protocol Lens24PlatformDelegate;
 
 @interface Lens24 : NSObject
+
+/// Validates and stores a production license key for this app bundle id. Pass nil to clear.
++ (BOOL)setLicenseKey:(NSString * _Nullable)licenseKey error:(NSError * _Nullable * _Nullable)error NS_SWIFT_NAME(setLicenseKey(_:));
+
+/// Returns whether card scanning is allowed (licensed or active evaluation). Sets `error` when denied.
++ (BOOL)verifyScanAccess:(NSError * _Nullable * _Nullable)error NS_SWIFT_NAME(verifyScanAccess());
 
 - (instancetype _Nonnull)initWithDelegate:(id<Lens24PlatformDelegate> _Nonnull)delegate resultMode:(Lens24ResultMode)resultMode container:(UIView * _Nonnull)container frameColor:(UIColor * _Nonnull)frameColor;
 
