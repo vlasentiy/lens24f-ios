@@ -1,4 +1,4 @@
-Copyright (c) 2026 Vlasentiy. All rights reserved.
+Copyright (c) 2026 Vlas Artanov. All rights reserved.
 
 The Lens24 iOS XCFrameworks in this repository (including Lens24 and lens24f
 binaries) are proprietary software. You may use them only in accordance with a
@@ -7,5 +7,7 @@ your application identifiers.
 
 You may not copy, modify, merge, publish, distribute, sublicense, or sell
 copies of these frameworks except as expressly permitted by your license.
+
+Open-source components embedded in the binaries are listed in THIRD_PARTY_NOTICES.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

@@ -14,7 +14,7 @@ Prebuilt **iOS XCFrameworks** for the [lens24f](https://github.com/vlasentiy/len
 
 ## Versioning
 
-Releases are tagged (`v0.0.1`, …). Use the tag that matches your **lens24f** plugin version.
+Releases are tagged (`v0.0.1`, `v0.0.2`, …). Use the tag that matches your **lens24f** plugin version.
 
 ## Layout
 
@@ -28,4 +28,4 @@ The lens24f CocoaPods integration fetches or copies these frameworks during `pod
 
 ## License
 
-Proprietary. See [LICENSE](LICENSE). Third-party components inside the binaries may be subject to their own licenses; retain notices required by your app’s legal review.
+Proprietary. See [LICENSE](LICENSE). Open-source components embedded in the binaries are listed in [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES); retain notices as required by your app’s legal review.
