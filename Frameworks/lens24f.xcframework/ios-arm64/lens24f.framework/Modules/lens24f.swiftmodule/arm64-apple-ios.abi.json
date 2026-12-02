@@ -34,8 +34,22 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
         "name": "Flutter",
         "printedName": "Flutter",
+        "declKind": "Import",
+        "moduleName": "lens24f"
+      },
+      {
+        "kind": "Import",
+        "name": "Lens24",
+        "printedName": "Lens24",
         "declKind": "Import",
         "moduleName": "lens24f"
       },
@@ -242,41 +256,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "lens24f"
-      },
-      {
-        "kind": "Import",
-        "name": "Security",
-        "printedName": "Security",
-        "declKind": "Import",
-        "moduleName": "lens24f"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "lens24f"
-      },
-      {
-        "kind": "Import",
-        "name": "CryptoKit",
-        "printedName": "CryptoKit",
-        "declKind": "Import",
-        "moduleName": "lens24f"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "lens24f"
-      },
-      {
-        "kind": "Import",
         "name": "AVFoundation",
         "printedName": "AVFoundation",
         "declKind": "Import",
@@ -303,196 +282,126 @@
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/CardImageEncoder.swift",
       "kind": "FloatLiteral",
-      "offset": 467,
+      "offset": 437,
       "length": 4,
       "value": "0.85"
     },
     {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 200,
-      "length": 2,
-      "value": "30"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 205,
-      "length": 2,
-      "value": "24"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 210,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 215,
-      "length": 2,
-      "value": "60"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 220,
-      "length": 4,
-      "value": "1000"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "IntegerLiteral",
-      "offset": 862,
-      "length": 4,
-      "value": "1000"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24BridgeErrors.swift",
       "kind": "StringLiteral",
-      "offset": 2022,
-      "length": 31,
-      "value": "\"com.vlasentiy.lens24f.license\""
+      "offset": 295,
+      "length": 38,
+      "value": "\"com.walletone.ios.Lens24.ErrorDomain\""
     },
     {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseGate.swift",
-      "kind": "StringLiteral",
-      "offset": 2085,
-      "length": 16,
-      "value": "\"trial_start_ms\""
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
-      "kind": "StringLiteral",
-      "offset": 80,
-      "length": 66,
-      "value": "\"eb62329a41ac2f6f969d07c95e442d24b3ef53d322d2de425faf8765166f1f61\""
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24BridgeErrors.swift",
       "kind": "IntegerLiteral",
-      "offset": 307,
+      "offset": 368,
       "length": 1,
-      "value": "2"
+      "value": "4"
     },
     {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24BridgeErrors.swift",
       "kind": "IntegerLiteral",
-      "offset": 367,
-      "length": 2,
-      "value": "16"
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicensePublicKey.swift",
-      "kind": "IntegerLiteral",
-      "offset": 374,
+      "offset": 405,
       "length": 1,
-      "value": "0"
+      "value": "5"
     },
     {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseVerifier.swift",
+      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "StringLiteral",
-      "offset": 216,
-      "length": 7,
-      "value": "\"L24.1\""
-    },
-    {
-      "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/Lens24LicenseVerifier.swift",
-      "kind": "StringLiteral",
-      "offset": 264,
-      "length": 45,
-      "value": "\"^[A-Za-z][A-Za-z0-9_]*(\\.[A-Za-z0-9_]+)+$\""
+      "offset": 191,
+      "length": 18,
+      "value": "\"AlignedCardImage\""
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 175,
+      "offset": 338,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 205,
+      "offset": 368,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 237,
+      "offset": 400,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 261,
+      "offset": 424,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 514,
+      "offset": 1218,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1063,
+      "offset": 1263,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1108,
+      "offset": 1295,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1140,
-      "length": 5,
-      "value": "false"
+      "kind": "Array",
+      "offset": 1813,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 13959,
+      "offset": 16326,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19532,
+      "offset": 22510,
       "length": 4,
       "value": "1023"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19586,
+      "offset": 22564,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 19644,
+      "offset": 22622,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/dn240293avo\/Projects\/home\/flutter\/lens24f\/ios\/lens24f\/Sources\/lens24f\/ScanCardViewController.swift",
       "kind": "FloatLiteral",
-      "offset": 19679,
+      "offset": 22657,
       "length": 4,
       "value": "0.55"
     }

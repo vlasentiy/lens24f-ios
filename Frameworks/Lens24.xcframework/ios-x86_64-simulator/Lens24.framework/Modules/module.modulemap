@@ -1,0 +1,6 @@
+framework module Lens24 {
+  umbrella header "Lens24.h"
+  export *
+
+  module * { export * }
+}
