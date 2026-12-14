@@ -59,6 +59,9 @@ typedef NS_ERROR_ENUM(Lens24ErrorDomain, Lens24ErrorCode) {
 /// Returns whether card scanning is allowed (licensed or active evaluation). Sets `error` when denied.
 + (BOOL)verifyScanAccess:(NSError * _Nullable * _Nullable)error NS_SWIFT_NAME(verifyScanAccess());
 
+/// YES when no Lens24 instance is tearing down the shared capture session (safe to present another scanner).
++ (BOOL)isGlobalCameraSessionIdle NS_SWIFT_NAME(isGlobalCameraSessionIdle());
+
 - (instancetype _Nonnull)initWithDelegate:(id<Lens24PlatformDelegate> _Nonnull)delegate resultMode:(Lens24ResultMode)resultMode container:(UIView * _Nonnull)container frameColor:(UIColor * _Nonnull)frameColor;
 
 - (instancetype _Nonnull)initWithDelegate:(id<Lens24PlatformDelegate> _Nonnull)delegate recognizerMode:(Lens24DataMode)recognizerMode resultMode:(Lens24ResultMode)resultMode container:(UIView * _Nonnull)container frameColor:(UIColor * _Nonnull)frameColor;
